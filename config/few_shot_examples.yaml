@@ -344,8 +344,7 @@ examples:
   - input: "Network interface is down"
     output: "node_network_up{device!=\"lo\"} == 0"
   
-  - input: "High TCP time wait (>10000)"
-    output: "node_netstat_tcp_curr_estab > 10000"
+  - input: "High TCP time wait (>8000)"
+    output: "node_sockstat_TCP_tw > 8000"
   
-  - input: "Too many sockets in close wait (>100)"
-    output: "node_netstat_tcp_close_wait > 100"
+  
