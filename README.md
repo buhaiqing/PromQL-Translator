@@ -1,6 +1,6 @@
 # Prometheus Alert Rule Translator
 
-A natural language to Prometheus Query Language (PromQL) translator built with FastAPI and DashScope (AlibabaCloud).
+A natural language to Prometheus Query Language (Text-to-PromQL) translator built with FastAPI and DashScope (AlibabaCloud).
 
 ## Overview
 
