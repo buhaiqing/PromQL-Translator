@@ -18,7 +18,7 @@ Alert when CPU usage is above 80%
 
 ## Features
 
-- 自然语言转PromQL (DashScope qwen-plus模型)
+- Natural language to PromQL translation (DashScope qwen-plus model)
 - FastAPI-based REST API for easy integration
 - Support for additional context and metric names
 - Error handling and validation
@@ -27,18 +27,18 @@ Alert when CPU usage is above 80%
 ## Prerequisites
 
 - Python 3.10+
-- DashScope API key (阿里云DashScope平台)
+- DashScope API key (Alibaba Cloud DashScope platform)
 
 ## Installation
 
 ```bash
 # Clone or copy this directory
-cd /Users/bohaiqing/test/ai_agent/ex30
+cd /Users/bohaiqing/opensource/git/PromQL-Translator
 
 # Install dependencies
 pip install -e .
 
-# Or with pip and the project directly
+# Or install directly with pip
 pip install fastapi uvicorn openai pydantic python-dotenv
 ```
 
@@ -177,7 +177,7 @@ up{job=~".*"} == 0
 ### Running Tests
 
 ```bash
-# Run tests (to be added)
+# Run tests
 pytest
 ```
 
@@ -192,7 +192,7 @@ pylint app/
 ## Project Structure
 
 ```
-ex30/
+PromQL-Translator/
 ├── app/
 │   ├── __init__.py
 │   ├── main.py          # FastAPI application and endpoints
